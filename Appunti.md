@@ -11,4 +11,11 @@ source .virtualenv/bin/activate
 deactivate
 ```
 
+### Dependencies
+Per installare nuove dipendenze, è sufficiente inserire nel file pyproject.toml le nuove librerie e poi lanciare:
+
+```
+pip install .
+```
+
 

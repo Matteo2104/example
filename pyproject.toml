@@ -7,8 +7,11 @@ name = "example"
 version = "0.1.0"
 description = "Example Microservices with FastAPI and Docker"
 readme = "README.md"
-requires-python = ">=3.11"
-dependencies = []
+requires-python = ">=3.9"
+dependencies = [
+    "uvicorn",
+    "fastapi"
+]
 
 [project.optional-dependencies]
 dev = []
